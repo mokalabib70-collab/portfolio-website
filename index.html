@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jounier Maged — Graphic Designer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">Jounier Maged</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="behance-btn" href="#" target="_blank" id="behanceLink">Behance</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-inner container">
+      <div class="hero-text">
+        <h1>Jounier Maged</h1>
+        <p class="tagline">Creative Graphic Designer passionate about visual storytelling and modern branding.</p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn">View Work</a>
+          <a href="#contact" class="btn ghost">Contact</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="card-image">
+          <img src="./Images/gd.avif" alt="Doppio Coffee branding" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container">
+    <h2 class="section-title">About</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm a modern graphic designer specializing in branding, packaging and visual identity , 
+          create meaningful visuals that help brands communicate clearly and beautifully — from concept to final art.
+        </p>
+        <p>
+          Tools: Adobe Illustrator, Photoshop, InDesign. Interested in brand systems, packaging, and editorial design.
+        </p>
+        <a class="btn" href="#" download="JounierMaged_CV.pdf">Download CV</a>
+      </div>
+      <div class="about-image">
+        <img src="./Images/about.avif" alt="Fine Arts branding" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="grid">
+      <!-- Project 1 -->
+      <article class="project-card">
+        <button class="project-thumb" data-title="Juicy Pop — Juice Packaging" data-desc="A vibrant packaging identity for Juicy Pop — playful illustrations and bold typography for shelf impact." data-img="assets/juice.jpg">
+          <img src="./Images/juice.jpg" alt="Juicy Pop packaging" />
+        </button>
+        <div class="project-info">
+          <h3>Juicy Pop — Juice Packaging</h3>
+          <p>Vibrant packaging design featuring character illustrations and bold color to reflect freshness and energy.</p>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <button class="project-thumb" data-title="Doppio Coffee — Brand Identity" data-desc="Warm and elegant branding for a natural coffee brand, combining hand-drawn elements and earthy tones." data-img="assets/coffe.jpg">
+          <img src="./Images/coffe.jpg" alt="Doppio Coffee" />
+        </button>
+        <div class="project-info">
+          <h3>Doppio Coffee — Brand Identity</h3>
+          <p>Elegant identity and packaging concept that emphasizes authenticity and quality of the coffee experience.</p>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <button class="project-thumb" data-title="Fine Arts — University Branding" data-desc="A complete rebranding concept for the Faculty of Fine Arts including logo, stationery, and merchandise." data-img="assets/finearts.jpg">
+          <img src="./Images/finearts.jpg" alt="Fine Arts branding" />
+        </button>
+        <div class="project-info">
+          <h3>Fine Arts — University Branding</h3>
+          <p>Rebranding project with logo, stationery and merch — focused on creativity and academic elegance.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <form id="contactForm" class="contact-form">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" rows="5" placeholder="Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p>Available for freelance and collaboration.</p>
+        <p><strong>Email:</strong> <span id="emailText">hello@example.com</span></p>
+        <p class="socials">
+          <a href="#" id="behanceFooter" target="_blank">Behance</a> • <a href="#" target="_blank">Instagram</a> • <a href="#" target="_blank">LinkedIn</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Jounier Maged — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Modal for project preview -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="close">✕</button>
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-meta">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

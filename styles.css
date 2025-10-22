@@ -1,0 +1,324 @@
+/* ===== General Reset ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0b0b0b;
+  color: #eaeaea;
+  line-height: 1.6;
+}
+
+/* ===== Container ===== */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ===== Header ===== */
+.site-header {
+  background-color: #111;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #eaeaea;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffb347;
+}
+
+.behance-btn {
+  background-color: #1877f2;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  color: white !important;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  min-height: 90vh;
+  background: radial-gradient(circle at top left, #222, #0b0b0b);
+  color: white;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 280px;
+  padding: 2rem;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  color: #ffb347;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  margin: 1rem 0 2rem;
+  color: #ccc;
+}
+
+.hero-cta .btn {
+  margin-right: 1rem;
+}
+
+.hero-art img {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(255, 179, 71, 0.2);
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #ffb347;
+  color: #111;
+  font-weight: 600;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #ffd194;
+  transform: translateY(-2px);
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 2px solid #ffb347;
+  color: #ffb347;
+}
+
+.btn.ghost:hover {
+  background: #ffb347;
+  color: #111;
+}
+
+/* ===== About ===== */
+.about {
+  padding: 3rem 0; /* قللنا الـ padding العمودي */
+  display: grid;
+  gap: 1rem; /* قربنا المسافات بين العنوان والنص */
+}
+
+.about h2 {
+  font-size: 2.2rem; /* كبرنا العنوان */
+  margin-bottom: 0.5rem; /* خلي المسافة صغيرة بين العنوان والفقرة */
+  color: #fff;
+  text-align: left; /* أو center لو حابة */
+}
+
+.about-text {
+  flex: 1;
+  font-size: 1.15rem; /* كبرنا الخط */
+  line-height: 1.8;
+  color: #ddd;
+  max-width: 700px;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+}
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 3px 20px rgba(255, 179, 71, 0.2);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background-color: #ffb347;
+  color: #111;
+  padding: 0.8rem 1.6rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffa31a;
+}
+
+.about-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+
+
+/* ===== Portfolio ===== */
+.portfolio {
+  padding: 5rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: #1a1a1a;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-thumb img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.project-info {
+  margin-top: 1rem;
+}
+
+.project-info h3 {
+  color: #ffb347;
+  font-size: 1.1rem;
+}
+
+/* ===== Contact ===== */
+.contact {
+  padding: 5rem 0;
+}
+
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.contact-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.socials a {
+  color: #ffb347;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  text-align: center;
+  padding: 2rem 0;
+  background-color: #111;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* ===== Modal ===== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.modal-inner {
+  background: #1a1a1a;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 600px;
+  text-align: center;
+}
+
+.modal-inner img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
